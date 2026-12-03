@@ -26,4 +26,4 @@ Santa Catarina, Brazil · Computer Science at FURB
 
 ---
 
-[LinkedIn](https://www.linkedin.com/in/pedro-felipe-matos-menezes/) · [Email](mailto:pedrofmm13@gmail.com)
+[LinkedIn](https://www.linkedin.com/in/pedro-fmm/) · [Email](mailto:pedrofmm13@gmail.com)
